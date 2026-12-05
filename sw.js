@@ -1,7 +1,7 @@
 /* Pharma Quiz service worker
    Strategy: network-first for pages (so edits and ad updates show up immediately),
    cache-first for icons/manifest/static assets. Cache name is versioned. */
-const VERSION = 'pharma-quiz-v1';
+const VERSION = 'pharma-quiz-v2';
 const CACHE = VERSION;
 const CORE = [
   './',
